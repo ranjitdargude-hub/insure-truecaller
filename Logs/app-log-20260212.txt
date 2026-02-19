@@ -1,0 +1,12 @@
+2026-02-12 10:14:01.665 +05:30 [ERR] ENROLLMENT request failed
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.ArgumentNullException.Throw(String paramName)
+   at System.Text.Encoding.GetBytes(String s)
+   at insure_truecaller.Helpers.AesCryptoHelper.Decrypt(String payloadEncoded, String ivEncoded, String secretKey) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Helpers\insure_truecaller.cs:line 44
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 83
+2026-02-12 18:15:57.814 +05:30 [ERR] ENROLLMENT request failed
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at insure_truecaller.Helpers.AesCryptoHelper.Decrypt(String payloadEncoded, String ivEncoded, String secretKey) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Helpers\insure_truecaller.cs:line 42
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 98

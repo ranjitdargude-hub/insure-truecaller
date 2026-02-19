@@ -1,0 +1,150 @@
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.Development.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.staticwebassets.endpoints.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.exe
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.deps.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.runtimeconfig.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.pdb
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Caching.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Net.Http.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\IdentityModel.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.AspNetCore.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Formatting.Compact.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Debug.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.AssemblyReference.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.GeneratedMSBuildEditorConfig.editorconfig
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfoInputs.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfo.cs
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.CoreCompileInputs.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cs
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\scopedcss\bundle\insure-truecaller.styles.css
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.development.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-t.49EDAD99.Up2Date
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\refint\insure-truecaller.dll
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.pdb
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.genruntimeconfig.cache
+D:\Self-Study & Research\insure-truecaller\insure-truecaller\obj\Debug\net8.0\ref\insure-truecaller.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.staticwebassets.endpoints.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.exe
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.deps.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.runtimeconfig.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.pdb
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Caching.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Net.Http.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\IdentityModel.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.AspNetCore.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Formatting.Compact.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Debug.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.AssemblyReference.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfoInputs.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfo.cs
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.CoreCompileInputs.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\scopedcss\bundle\insure-truecaller.styles.css
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-t.49EDAD99.Up2Date
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\refint\insure-truecaller.dll
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.pdb
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.genruntimeconfig.cache
+C:\Users\Jayshree Patil\Downloads\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\ref\insure-truecaller.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.Development.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\appsettings.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.staticwebassets.endpoints.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.exe
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.deps.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.runtimeconfig.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\insure-truecaller.pdb
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Caching.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Celusion.Net.Http.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\FluentValidation.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\IdentityModel.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.AspNetCore.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Formatting.Compact.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.Debug.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.AssemblyReference.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.GeneratedMSBuildEditorConfig.editorconfig
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfoInputs.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.AssemblyInfo.cs
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.csproj.CoreCompileInputs.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cs
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.MvcApplicationPartsAssemblyInfo.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\scopedcss\bundle\insure-truecaller.styles.css
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.development.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-t.49EDAD99.Up2Date
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\refint\insure-truecaller.dll
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.pdb
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\insure-truecaller.genruntimeconfig.cache
+D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\obj\Debug\net8.0\ref\insure-truecaller.dll

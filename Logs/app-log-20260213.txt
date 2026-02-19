@@ -1,0 +1,72 @@
+2026-02-13 10:13:59.592 +05:30 [ERR] ENROLLMENT request failed
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 126
+2026-02-13 11:13:35.533 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 214
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 178
+2026-02-13 11:14:03.902 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 214
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 178
+2026-02-13 11:15:01.774 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 214
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 178
+2026-02-13 11:16:01.562 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 214
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 178
+2026-02-13 15:51:04.902 +05:30 [ERR] EnrollmentInfo failed
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at insure_truecaller.Controllers.AesKeyController.CallEnrollmentInfoApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 242
+   at insure_truecaller.Controllers.AesKeyController.EnrollInfo(String payload, String iv) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 52
+2026-02-13 15:52:42.300 +05:30 [ERR] EnrollmentInfo failed
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at insure_truecaller.Controllers.AesKeyController.CallEnrollmentInfoApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 242
+   at insure_truecaller.Controllers.AesKeyController.EnrollInfo(String payload, String iv) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 52

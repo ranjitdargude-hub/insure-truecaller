@@ -1,0 +1,18 @@
+2026-02-11 16:58:48.244 +05:30 [ERR] PolicyRequest failed
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at insure_truecaller.Helpers.AesCryptoHelper.Decrypt(String payloadEncoded, String ivEncoded, String secretKey) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Helpers\insure_truecaller.cs:line 43
+   at insure_truecaller.Controllers.AesKeyController.PolicyRequest(String payload, String iv) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 106
+2026-02-11 16:59:59.353 +05:30 [ERR] PolicyRequest failed
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at insure_truecaller.Helpers.AesCryptoHelper.Decrypt(String payloadEncoded, String ivEncoded, String secretKey) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Helpers\insure_truecaller.cs:line 43
+   at insure_truecaller.Controllers.AesKeyController.PolicyRequest(String payload, String iv) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 106
+2026-02-11 17:04:41.802 +05:30 [ERR] PolicyRequest failed
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at insure_truecaller.Helpers.AesCryptoHelper.Decrypt(String payloadEncoded, String ivEncoded, String secretKey) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Helpers\insure_truecaller.cs:line 42
+   at insure_truecaller.Controllers.AesKeyController.PolicyRequest(String payload, String iv) in D:\insure-truecaller (3)\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 106

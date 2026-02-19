@@ -1,0 +1,75 @@
+2026-02-16 10:59:34.079 +05:30 [INF] HTTP GET /swagger responded 301 in 14.7202 ms
+2026-02-16 10:59:34.755 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 329.4296 ms
+2026-02-16 10:59:34.955 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 147.9968 ms
+2026-02-16 10:59:34.955 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 148.3310 ms
+2026-02-16 10:59:35.037 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 229.8072 ms
+2026-02-16 10:59:35.489 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 39.5995 ms
+2026-02-16 11:05:57.806 +05:30 [INF] HTTP GET /swagger responded 301 in 4.6598 ms
+2026-02-16 11:05:58.007 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 98.9566 ms
+2026-02-16 11:05:58.061 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 24.3722 ms
+2026-02-16 11:05:58.061 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 29.5615 ms
+2026-02-16 11:05:58.091 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 54.3161 ms
+2026-02-16 11:05:58.803 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 15.1641 ms
+2026-02-16 11:15:54.906 +05:30 [INF] HTTP POST /insurance/enrollment responded 200 in 27974.1092 ms
+2026-02-16 11:34:48.312 +05:30 [INF] HTTP GET /swagger responded 301 in 16.0259 ms
+2026-02-16 11:34:48.887 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 274.3935 ms
+2026-02-16 11:34:49.095 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 151.8082 ms
+2026-02-16 11:34:49.096 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 153.2269 ms
+2026-02-16 11:34:49.156 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 207.1483 ms
+2026-02-16 11:34:49.588 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 25.5967 ms
+2026-02-16 11:38:51.932 +05:30 [INF] HTTP GET /swagger responded 301 in 13.6723 ms
+2026-02-16 11:38:52.372 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 225.0616 ms
+2026-02-16 11:38:52.510 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 125.2582 ms
+2026-02-16 11:38:52.513 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 128.9224 ms
+2026-02-16 11:38:52.561 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 163.8719 ms
+2026-02-16 11:38:52.903 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 24.1011 ms
+2026-02-16 11:39:37.416 +05:30 [INF] HTTP POST /insurance/enrollment responded 200 in 21934.0715 ms
+2026-02-16 11:40:14.248 +05:30 [INF] HTTP POST /insurance/enrollment responded 200 in 12411.5989 ms
+2026-02-16 16:38:35.134 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token)
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType)
+2026-02-16 16:38:56.005 +05:30 [ERR] ENROLLMENT request failed
+System.Text.Json.JsonException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token)
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType)
+2026-02-16 17:25:16.024 +05:30 [ERR] ENROLLMENT request failed
+System.Net.Http.HttpRequestException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (truecaller.connect.celusion.dev:443)
+ ---> System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at insure_truecaller.Controllers.AesKeyController.CallPolicyRequestApiAsync(Object request, String token) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 358
+   at insure_truecaller.Controllers.AesKeyController.HandlePolicyRequest(String payload, String iv, String requestType) in D:\insure-truecaller V1\insure-truecaller\insure-truecaller\insure-truecaller\Controllers\AesKeyController.cs:line 312

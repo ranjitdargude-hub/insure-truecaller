@@ -1,0 +1,139 @@
+[
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "Cancel",
+    "RelativePath": "insurance/cancel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "iv",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "Decrypt",
+    "RelativePath": "insurance/decrypt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "insure_truecaller.Models.CipherPayload",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "Encrypt",
+    "RelativePath": "insurance/encrypt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "json",
+        "Type": "System.Object",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "Endorsement",
+    "RelativePath": "insurance/endrosement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "iv",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "Enroll",
+    "RelativePath": "insurance/enroll",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "iv",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "EnrollInfo",
+    "RelativePath": "insurance/EnrollInfo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "iv",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "insure_truecaller.Controllers.AesKeyController",
+    "Method": "PolicyRequest",
+    "RelativePath": "insurance/policyrequest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "iv",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
